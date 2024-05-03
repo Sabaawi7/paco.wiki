@@ -23,3 +23,5 @@ Die Navigation erfolgte mit definierten Pfaden in der app.routes.ts.
 **Jakob**
 
 *1.Sprint*
+
+Im ersten Sprint habe ich innerhalb der "Gast-UI-Component" ein Progressbar implementiert, welche auf zugehörige Variablen zugreift und anzeigt wie viele Fragen des Beratungsinterviews beantwortet wurden. Dazu kommt eine Methode, welche bei jeder Interaktion mit dem Chat den Progress updatet. Dafür habe ich im selben Branch wie Georgios gearbeitet, mich mit ihm abgesprochen und zusammen alle Merge-Konflikte gelöst.
