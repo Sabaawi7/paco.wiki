@@ -1,12 +1,6 @@
 Willkommen auf der paco Wiki Homepage!
 
-Navigiere hier durch verschiedene Informationsseiten:
+Informationen über unsere Organisation und Teamstruktur finden Sie in notion unter dem link: 
+https://www.notion.so/Wiki-af8c7de8d2844a29ad571c8ab740735e?p=a0b1d83b20e643379af34b4828558dba&pm=c
 
-* [Aufbau](https://github.com/Sabaawi7/paco/wiki/Aufbau)
-* [Sprintüberblick](https://github.com/Sabaawi7/paco/wiki/Sprintüberblick)
-* [Aufgabenverteilung](https://github.com/Sabaawi7/paco/wiki/Aufgabenverteilung)
-* [Docker](https://github.com/Sabaawi7/paco/wiki/Docker)
-* [Testing](https://github.com/Sabaawi7/paco/wiki/Testing)
-* [Github pages](https://github.com/Sabaawi7/paco/wiki/GithubPages)
-* [Research](https://github.com/Sabaawi7/paco/wiki/Research)
 
