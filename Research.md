@@ -1,1 +1,0 @@
-//Informationen wie man sich informiert hat/Inspirationen 
